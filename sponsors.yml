@@ -1,0 +1,39 @@
+# Central sponsor badge registry for logos.galtzo.com
+# Rendered to docs/assets/images/sponsors/ by kettle-sponsors.
+theme:
+  animate: always
+  coin_metal: gold
+
+readme:
+  local_dir: docs/assets/images/sponsors
+
+sponsors:
+  - name: HealthSherpa
+    target_href: https://healthsherpa.com
+    logo: docs/assets/images/healthsherpa/logo.jpg
+    description: GitHub Sponsors
+    kind: financial
+  - name: Microsoft
+    target_href: https://opensource.microsoft.com
+    logo: docs/assets/images/microsoft/logo.svg
+    since: "2026-03-01"
+    description: Azure compute resources & Copilot Max
+    kind: compute
+  - name: SerpApi
+    target_href: https://serpapi.com
+    logo: docs/assets/images/serpapi/logo.svg
+    since: "2026-08"
+    description: ruby-oauth org
+    kind: financial
+  - name: Alpha-Omega
+    target_href: https://alpha-omega.dev
+    logo: docs/assets/images/alpha-omega/logo.svg
+    since: "2025-08"
+    until: "2027-12-31"
+    description: ruby-oauth/oauth2
+    kind: financial
+  - name: Sonar (Tidelift)
+    target_href: https://www.sonarsource.com
+    logo: docs/assets/images/sonar/logo.png
+    description: oauth, oauth2, snaky_hash, version_gem · via Tidelift
+    kind: financial
