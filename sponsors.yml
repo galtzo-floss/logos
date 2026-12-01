@@ -41,5 +41,6 @@ sponsors:
   - name: Sonar (Tidelift)
     target_href: https://www.sonarsource.com
     logo: docs/assets/images/sonar/logo.png
+    until: "2026-12-31"
     description: oauth, oauth2, snaky_hash, version_gem · via Tidelift
     kind: financial
