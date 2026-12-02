@@ -24,7 +24,7 @@ sponsors:
     logo: docs/assets/images/github/logo.svg
     since: "2026-12-01"
     description: Copilot Max
-    kind: compute
+    kind: services
   - name: SerpApi
     target_href: https://serpapi.com
     logo: docs/assets/images/serpapi/logo.svg
